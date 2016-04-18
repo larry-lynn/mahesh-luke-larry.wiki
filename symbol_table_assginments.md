@@ -19,6 +19,22 @@
 * update token list wiki page DONE 
 * create new non-terminal methods to match new rules 
 * writeln & vardecl -> sigma Larry DONE 
-* reserved word checker rewrite (wait for a response from Dr Ross) LUKE DONE * create a new typedef enum for parse / symbol errors Larry * create dedicated method for handling errors (optional) * extend symbol table so we can handle functions Larry DONE * create a wiki page for parse / symbol error types DONE * update parser / use symbol table to resolve ambiguities Larry DONE * Statement: disambiguate Assignment vs Procedure Larry DONE * Assignment-Statement: disambiguate identifier vs function identifier Larry DONE * Factor: disambiguate identifier vs function-identifier Larry DONE * create new updated LL1 table DEFERRED THIS FOR NOW * update build file, run only symbol table tests by default Larry DONE * upgrade symbol table dump format - extra info for func & proc params Larry DONE
+* reserved word checker rewrite (wait for a response from Dr Ross) LUKE DONE 
+* create a new typedef enum for parse / symbol errors Larry 
+* create dedicated method for handling errors (optional) 
+* extend symbol table so we can handle functions Larry DONE 
+* create a wiki page for parse / symbol error types DONE 
+* update parser / use symbol table to resolve ambiguities Larry DONE 
+* Statement: disambiguate Assignment vs Procedure Larry DONE 
+* Assignment-Statement: disambiguate identifier vs function identifier Larry DONE 
+* Factor: disambiguate identifier vs function-identifier Larry DONE 
+* create new updated LL1 table DEFERRED THIS FOR NOW 
+* update build file, run only symbol table tests by default Larry DONE 
+* upgrade symbol table dump format - extra info for func & proc params Larry DONE
 
-OUTSTANDING QUESTIONS * How do we further segment 'semantic records' & the construction of the symbol table from parser: analyzer? ANSWERED * ask about data types again * factor -> String? * MP_FIXED scanned for but unused. correct? * Unsigned-Float not a Type according to CFG?
+OUTSTANDING QUESTIONS 
+* How do we further segment 'semantic records' & the construction of the symbol table from parser: analyzer? ANSWERED 
+* ask about data types again 
+* factor -> String? 
+* MP_FIXED scanned for but unused. correct? 
+* Unsigned-Float not a Type according to CFG?
