@@ -13,4 +13,4 @@ Wiki page links
 * [[semantic_analyzer_assignments|semantic_analyzer_assignments]]
 * [[symbol_table_assginments|symbol_table_assginments]]
 * [[testsuite_fixes_assignments|testsuite_fixes_assignments]]
-* [[ebnf_definition|ebnf_definition]]
+* [[token_regular_expressions|token_regular_expressions]]
