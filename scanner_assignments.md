@@ -16,15 +16,15 @@ Determine if an identifier is a reserved word (hash table? bin search tree? sequ
 
 ## Luke
 
-Identifier --DONE (Will get Reserved words done)
+Identifier **--DONE (Will get Reserved words done)**
 
-Symbol1 MP_PERIOD "." --DONE
+Symbol1 MP_PERIOD "." **--DONE**
 
-Symbol4 MP_LPAREN "(" --DONE
+Symbol4 MP_LPAREN "(" **--DONE**
 
-Symbol5 MP_RPAREN ")" --DONE
+Symbol5 MP_RPAREN ")" **--DONE**
 
-Symbol11 MP_TIMES ""--DONE
+Symbol11 MP_TIMES "*" **--DONE**
 
 ## Larry
 
