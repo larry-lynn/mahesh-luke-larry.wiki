@@ -2,17 +2,17 @@
 
 ## Mahesh
 
-Float --DONE Implemented a new FSM that handles integers, fixed point numbers and floating point numbers
+Float **--DONE Implemented a new FSM that handles integers, fixed point numbers and floating point numbers**
 
-Symbol2 MP_COMMA "," --DONE
+Symbol2 MP_COMMA "," **--DONE**
 
-Symbol6 MP_EQUAL "=" --DONE
+Symbol6 MP_EQUAL "=" **--DONE**
 
-Symbol7 MP_GTHAN ">" --DONE MP_GEQUAL ">=" --DONE
+Symbol7 MP_GTHAN ">" **--DONE** MP_GEQUAL ">=" **--DONE**
 
-Symbol12 MP_COLON ":" --DONE MP_ASSIGN ":=" --DONE
+Symbol12 MP_COLON ":" **--DONE** MP_ASSIGN ":=" **--DONE**
 
-Determine if an identifier is a reserved word (hash table? bin search tree? sequential search?) --DONE
+Determine if an identifier is a reserved word (hash table? bin search tree? sequential search?) **--DONE**
 
 ## Luke
 
