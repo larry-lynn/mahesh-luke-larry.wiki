@@ -77,22 +77,40 @@ git pull
 
 you can still get all of your existing work out of file.java.bak
 
-What if I deleted a file and git pull says 'up to date'
+**What if I deleted a file and git pull says 'up to date'**
 
-you can refresh the file from the repository with rm file.java git checkout file.java
+you can refresh the file from the repository with 
 
-Unstage a locally modified file & remove it from the commit list
+```
+rm file.java git 
+checkout file.java
+```
 
-use this to undo your changes if you messed up a 'git add'. you can't undo your work this way after you have done a 'git commit' git reset HEAD myfile
+**Unstage a locally modified file & remove it from the commit list**
 
-Delete a file from the repository
+use this to undo your changes if you messed up a 'git add'. you can't undo your work this way after you have done a 'git commit' 
 
-git rm <file>
+```git reset HEAD myfile```
 
-Add a git tag
+**Delete a file from the repository**
 
-This tags the current point in history of the git repository git tag -a parser-freeze -m 'freezing a copy of the parser for testing by Dr. Ross & his TA' git tag git push --tags
+```git rm <file>```
 
-Get a copy of the code in the state marked by a certain git tag
+**Add a git tag**
 
-git clone https://code.google.com/p/mahesh-luke-larry/ cd mahesh-luke-larry/ git tag -l git checkout parser-freeze
+This tags the current point in history of the git repository 
+
+```
+git tag -a parser-freeze -m 'freezing a copy of the parser for testing by Dr. Ross & his TA' 
+git tag 
+git push --tags
+```
+
+**Get a copy of the code in the state marked by a certain git tag**
+
+```
+git clone https://code.google.com/p/mahesh-luke-larry/ 
+cd mahesh-luke-larry/ 
+git tag -l 
+git checkout parser-freeze
+```
