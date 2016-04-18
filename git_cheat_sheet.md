@@ -52,7 +52,7 @@ you get those big long hashes from the git log git
 
 ```diff -r <big long hash 1> -r <big long hash 2> myfile```
 
-***Set it up so I don't have to authenticate every time I push with that weird password for Google code**
+***Set it up so I don't have to authenticate every time I push with that weird password for Google code***
 
 Go to your home directory (location changes from machine to machine) 
 
