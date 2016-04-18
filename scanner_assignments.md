@@ -1,4 +1,4 @@
-# # # Current Work Assignments
+# Current Work Assignments
 
 Mahesh
 
