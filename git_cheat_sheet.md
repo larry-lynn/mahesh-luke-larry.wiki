@@ -2,7 +2,7 @@
 
 **How to get a local repository of the source code to work on**
 
-```git clone https://code.google.com/p/mahesh-luke-larry/``
+```git clone https://code.google.com/p/mahesh-luke-larry/```
 
 **Get your local copy of the repository up to date**
 this is a good idea to do just before you start a coding session to make sure you have all of the code from the other team members 
