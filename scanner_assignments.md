@@ -1,6 +1,6 @@
 # Current Work Assignments
 
-Mahesh
+## Mahesh
 
 Float --DONE Implemented a new FSM that handles integers, fixed point numbers and floating point numbers
 
@@ -14,7 +14,7 @@ Symbol12 MP_COLON ":" --DONE MP_ASSIGN ":=" --DONE
 
 Determine if an identifier is a reserved word (hash table? bin search tree? sequential search?) --DONE
 
-Luke
+## Luke
 
 Identifier --DONE (Will get Reserved words done)
 
@@ -26,7 +26,7 @@ Symbol5 MP_RPAREN ")" --DONE
 
 Symbol11 MP_TIMES ""--DONE
 
-Larry
+## Larry
 
 Larry: Symbol8 MP_LTHAN "<" MP_LEQUAL "<=" MP_NEQUAL "<>" --DONE
 
