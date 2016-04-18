@@ -1,4 +1,5 @@
-``` uPascal Definition (EBNF)
+``` 
+uPascal Definition (EBNF)
 
 Program = ProgramHeading ";" Block "." ProgramHeading = "program" Identifier
 
