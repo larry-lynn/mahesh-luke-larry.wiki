@@ -1,6 +1,7 @@
 # Git Cheat Sheet
 
 **How to get a local repository of the source code to work on**
+
 ```git clone https://code.google.com/p/mahesh-luke-larry/``
 
 **Get your local copy of the repository up to date**
