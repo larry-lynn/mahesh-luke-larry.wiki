@@ -28,58 +28,58 @@ Symbol11 MP_TIMES "\*" **--DONE**
 
 ## Larry
 
-Larry: Symbol8 MP_LTHAN "<" MP_LEQUAL "<=" MP_NEQUAL "<>" --DONE
+Larry: Symbol8 MP_LTHAN "<" MP_LEQUAL "<=" MP_NEQUAL "<>" **--DONE**
 
-Symbol3 MP_SCOLON ";" --DONE
+Symbol3 MP_SCOLON ";" **--DONE**
 
-Symbol9 MP_PLUS "+" --DONE
+Symbol9 MP_PLUS "+" **--DONE**
 
-MP_EOF --DONE
+MP_EOF **--DONE**
 
-Symbol10 MP_MINUS "-" --DONE
+Symbol10 MP_MINUS "-" **--DONE**
 
-Hack existing code into an eclipse project --DONE
+Hack existing code into an eclipse project **--DONE**
 
 conform to java naming conventions
 
-skip comments with {} style --DONE
+skip comments with {} style **--DONE**
 
 skip comments with /* */ style (possibly unnecessary)
 
-move file reading from driver to dispatcher --DONE
+move file reading from driver to dispatcher **--DONE**
 
-turn dispatcher into FSM --DONE
+turn dispatcher into FSM **--DONE**
 
-specify file to read from command line --DONE
+specify file to read from command line **--DONE**
 
-Contact Scott Dowdle re java on esus --DONE
+Contact Scott Dowdle re java on esus **--DONE**
 
-Get scanner to compile and run on esus --DONE
+Get scanner to compile and run on esus **--DONE**
 
-write tokens to file (instead of just printing them out) --DONE
+write tokens to file (instead of just printing them out) **--DONE**
 
-implement getLexeme --DONE
+implement getLexeme **--DONE**
 
-implement getLineNumber --DONE
+implement getLineNumber **--DONE**
 
-implement getColumnNumber --DONE
+implement getColumnNumber **--DONE**
 
-Fix error handling to return error tokens --DONE
+Fix error handling to return error tokens **--DONE**
 
-Get better formatting for driver output --DONE
+Get better formatting for driver output **--DONE**
 
-Fix case of EOF just after a token --DONE
+Fix case of EOF just after a token **--DONE**
 
-(optional) print warnings to stderr --DONE
+(optional) print warnings to stderr **--DONE**
 
-Add handling for a generic MP_ERROR token --DONE
+Add handling for a generic MP_ERROR token **--DONE**
 
-String literal --DONE
+String literal **--DONE**
 
-Everyone
+## Everyone
 
 write extra test files every time we get a new fsm
 
 write stubs for scanner errors and scanner warnings as you find these scenarios
 
-Unassigned
+## Unassigned
