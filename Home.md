@@ -11,6 +11,6 @@ Wiki page links
 * [[parser_assignments|parser_assignments]]
 * [[scanner_assignments|scanner_assignments]]
 * [[semantic_analyzer_assignments|semantic_analyzer_assignments]]
-* [[ebnf_definition|ebnf_definition]]
+* [[symbol_table_assginments|symbol_table_assginments]]
 * [[ebnf_definition|ebnf_definition]]
 * [[ebnf_definition|ebnf_definition]]
