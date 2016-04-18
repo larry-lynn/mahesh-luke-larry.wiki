@@ -9,7 +9,7 @@ Wiki page links
 * [[numbered_grammar_rules|numbered_grammar_rules]]
 * [[parse_symbol_errors|parse_symbol_errors]]
 * [[parser_assignments|parser_assignments]]
-* [[ebnf_definition|ebnf_definition]]
+* [[scanner_assignments|scanner_assignments]]
 * [[ebnf_definition|ebnf_definition]]
 * [[ebnf_definition|ebnf_definition]]
 * [[ebnf_definition|ebnf_definition]]
