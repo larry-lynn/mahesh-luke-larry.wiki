@@ -34,50 +34,50 @@
 * IR routines for FOR **Larry DONE**
 * IR routines for WHILE **Larry DONE**
 * IR routines for REPEAT/UNITL **Larry DONE**
-* fix bug with backing up SP at BEGIN & not restoring it at END Misunderstanding - dont do this
+* fix bug with backing up SP at BEGIN & not restoring it at END **Misunderstanding - dont do this**
 * add in type checking and casting for variable assignment
 * add in type checking for ordinal expressions on FOR loop
 * add in semantic actions for negative numbers, fix casting_test_less test. **Luke DONE**
 * fix complex if/else/loop test by always casting for loop expressions to int
-* restore 3 missing tests Mahesh DONE
-* move the type check logic for negation out of the parser and into the semantic analyzer Luke DONE
+* restore 3 missing tests **Mahesh DONE**
+* move the type check logic for negation out of the parser and into the semantic analyzer **Luke DONE**
 
 ## A level
 
-* pass extra semantic info around tree to support pass-by-ref Larry DONE
-* in parser, assemble actual parameters in an Array List Larry DONE
-* Write semantic code to emit IR that branches around functions & procedures on definition Larry DONE
-* memory management for function returns Larry DONE
-* memory management for pass by reference / pass by value Larry Proc done
-* update parser to pass semantic records that will be needed for pass-by-value Larry DONE
-* write IR code that loads parameter values deep in stack into func/proc activation records Larry DONE
-* IR routines to back up old Dx at the beginning of functions and procedures Larry DONE
+* pass extra semantic info around tree to support pass-by-ref **Larry DONE**
+* in parser, assemble actual parameters in an Array List **Larry DONE**
+* Write semantic code to emit IR that branches around functions & procedures on definition **Larry DONE**
+* memory management for function returns **Larry DONE**
+* memory management for pass by reference / pass by value **Larry Proc done**
+* update parser to pass semantic records that will be needed for pass-by-value **Larry DONE**
+* write IR code that loads parameter values deep in stack into func/proc activation records **Larry DONE**
+* IR routines to back up old Dx at the beginning of functions and procedures **Larry DONE**
 * IR routines to restore old Dx at end of functions and procedures Larry DONE
-* write cleanup IR that leaves function return on the stack Larry DONE
-* write teardown IR for proc local variables Larry DONE
-* write teardown IR for func local variables Larry DONE
-* write teardown IR for parameters for Procedures Larry DONE
-* write teardown IR for parameters for Function (different because of return) Larry DONE
-* write helper method to get the number of parameters for a function or procedure Larry DONE
-* fix bug for allocating memory for symbol table at BEGIN - needs to be earlier Larry DONE
-* upgrades necessary to compile with basic procedure that has no parameters Larry DONE
-* upgrades necessary to compile with procedure that has 1 parameter passed by value Larry DONE
-* upgrades necessary to compile with procedure that has 1 parameter passed by reference Larry DONE
+* write cleanup IR that leaves function return on the stack **Larry DONE**
+* write teardown IR for proc local variables **Larry DONE**
+* write teardown IR for func local variables **Larry DONE**
+* write teardown IR for parameters for Procedures **Larry DONE**
+* write teardown IR for parameters for Function (different because of return) **Larry DONE**
+* write helper method to get the number of parameters for a function or procedure **Larry DONE**
+* fix bug for allocating memory for symbol table at BEGIN - needs to be earlier **Larry DONE**
+* upgrades necessary to compile with basic procedure that has no parameters **Larry DONE**
+* upgrades necessary to compile with procedure that has 1 parameter passed by value **Larry DONE**
+* upgrades necessary to compile with procedure that has 1 parameter passed by reference **Larry DONE**
 * test with proc that has its own local vars
-* upgrade necessary to compile with procedure that has multiple call by value parameters Larry DONE
+* upgrade necessary to compile with procedure that has multiple call by value parameters **Larry DONE**
 * upgrades necessary to compile complex procedure with multiple args, mix of call by ref, call by val
-* upgrades necessary to compile with basic function that has no parameters Larry DONE
-* upgrades necessary to compile with function that has 1 parameter passed by value Larry DONE
+* upgrades necessary to compile with basic function that has no parameters **Larry DONE**
+* upgrades necessary to compile with function that has 1 parameter passed by value **Larry DONE**
 * upgrades necessary to compile with function that has 1 parameter passed by reference
-* upgrade necessary to compile with function that has multiple call by value parameters Larry DONE
+* upgrade necessary to compile with function that has multiple call by value parameters **Larry DONE**
 * upgrades necessary to compile complex function with multiple args, mix of call by ref, call by val
-* fix problem with order of allocation for param/local var memory & passing arg data Larry DONE
-* update semantic analyzer - add check to make sure the number of parameters passed to a function or procedure matches the * call definition Larry DONE
+* fix problem with order of allocation for param/local var memory & passing arg data **Larry DONE**
+* update semantic analyzer - add check to make sure the number of parameters passed to a function or procedure matches the * call definition **Larry DONE**
 * fix bug mentioned in comment in RSA test.
 
 ## Misc
 
-* update build file - separate out symbol table tests into separate directory; by default only run tests that generate IR * that actually works Larry DONE
+* update build file - separate out symbol table tests into separate directory; by default only run tests that generate IR * that actually works **Larry DONE**
 * Write a subroutine that deletes IR if we get a parse, symbol or semantic error
 
 ## Optional
