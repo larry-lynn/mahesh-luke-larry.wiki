@@ -5,23 +5,32 @@
 ```git clone https://code.google.com/p/mahesh-luke-larry/```
 
 **Get your local copy of the repository up to date**
-this is a good idea to do just before you start a coding session to make sure you have all of the code from the other team members 
+
+this is a good idea to do just before you start a coding session to make sure you have all of the code from the other team members
+ 
 ```git pull```
 
 **Get the copy of the code without updating**
+
 Sometimes you want to get the code without possibly changing what you have locally 
+
 ```git fetch```
 
 **Stage a locally modified file to be committed to your local repository**
+
 ```git add myfile```
 
-See the difference between your locally modified file and the most recent version of that file that was checked into the repository
+**See the difference between your locally modified file and the most recent version of that file that was checked into the repository**
 
-It is a very good idea to get into the habit of doing this before your commit to double check your work git diff myfile
+It is a very good idea to get into the habit of doing this before your commit to double check your work 
 
-Check the current status of files and your local repository
+```git diff myfile```
 
-Shows new files that have not yet been added to the repository, files that exist in the repository but have local changes that have not been checked in and files that have been checked in that are scheduled to be committed. Again, it's a good idea to get into the habit of doing this before a commit. git status
+**Check the current status of files and your local repository**
+
+Shows new files that have not yet been added to the repository, files that exist in the repository but have local changes that have not been checked in and files that have been checked in that are scheduled to be committed. Again, it's a good idea to get into the habit of doing this before a commit. 
+
+```git status```
 
 Commit to your local repsitory
 
