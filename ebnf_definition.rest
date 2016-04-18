@@ -26,7 +26,8 @@ VariableParameterSection = "var" IdentifierList : Type
 CompoundStatement = "begin" StatementSequence "end" 
 StatementSequence = Statement { ";" Statement } 
 Statement = SimpleStatement | StructuredStatement 
-SimpleStatement = EmptyStatement | ReadStatement | WriteStatement | AssignmentStatement | ProcedureStatement StructuredStatement = CompoundStatement | ConditionalStatement | RepetitiveStatement 
+SimpleStatement = EmptyStatement | ReadStatement | WriteStatement | AssignmentStatement | ProcedureStatement 
+StructuredStatement = CompoundStatement | ConditionalStatement | RepetitiveStatement 
 ConditionalStatement = IfStatement 
 RepetitiveStatement = WhileStatement | RepeatStatement | ForStatement
 
