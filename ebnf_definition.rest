@@ -48,7 +48,9 @@ Expression = SimpleExpression [ RelationalOperator SimpleExpression ]
 SimpleExpression = [ Sign ] Term { AddingOperator Term } 
 Term = Factor { MultiplyingOperator Factor } 
 Factor = UnsignedInteger | Variable | FunctionDesignator | "not" Factor | "(" Expression ")" 
-RelationalOperator = "=" | "<" | ">" | "<=" | ">=" | "<>" AddingOperator = "+" | "-" | "or" MultiplyingOperator = "*" | "div" | "mod" | "and" 
+RelationalOperator = "=" | "<" | ">" | "<=" | ">=" | "<>" 
+AddingOperator = "+" | "-" | "or" 
+MultiplyingOperator = "*" | "div" | "mod" | "and" 
 FunctionDesignator = FunctionIdentifier [ ActualParameterList ]
 
 Variable = VariableIdentifier 
