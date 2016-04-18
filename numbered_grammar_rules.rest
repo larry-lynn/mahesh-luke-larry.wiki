@@ -1,4 +1,5 @@
-``` 1:SystemGoal ⟶ Program eof 
+``` 
+1:SystemGoal ⟶ Program eof 
 2:Program ⟶ ProgramHeading ";" Block "." 3:ProgramHeading ⟶ "program" ProgramIdentifier 4:Block ⟶ VariableDeclarationPart ProcedureAndFunctionDeclarationPart StatementPart 5:VariableDeclarationPart ⟶ "var" VariableDeclaration ";" VariableDeclarationTail 6:VariableDeclarationTail ⟶ VariableDeclaration ";" VariableDeclarationTail 7: ⟶ ε 8:VariableDeclaration ⟶ Identifierlist ":" Type 9:Type ⟶ "Integer" 10:ProcedureAndFunctionDeclarationPart ⟶ ProcedureDeclaration ProcedureAndFunctionDeclarationPart 11: ⟶ FunctionDeclaration ProcedureAndFunctionDeclarationPart 12: ⟶ ε 13:ProcedureDeclaration ⟶ ProcedureHeading ";" Block ";" 14:FunctionDeclaration ⟶ FunctionHeading ";" Block ";" 
 15:ProcedureHeading ⟶ "procedure" procedureIdentifier OptionalFormalParameterList 16:FunctionHeading ⟶ "function" functionIdentifier OptionalFormalParameterList ":" Type 17:OptionalFormalParameterList ⟶ "(" FormalParameterSection FormalParameterSectionTail ")" 18: ⟶ ε 19:FormalParameterSectionTail ⟶ ";" FormalParameterSection FormalParameterSectionTail 20: ⟶ ε 21:FormalParameterSection ⟶ ValueParameterSection 22: ⟶ VariableParameterSection 
 23:ValueParameterSection ⟶ IdentifierList ":" Type 24:VariableParameterSection ⟶ "var" IdentifierList ":" Type 25:StatementPart ⟶ CompoundStatement 
