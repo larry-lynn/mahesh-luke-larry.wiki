@@ -1,7 +1,7 @@
 ## C level
 
-pass type data from term down to factor tail Larry DONE
-use semantic data from term in factor tail to do type checking and casting Larry DONE
+* pass type data from term down to factor tail Larry DONE
+* use semantic data from term in factor tail to do type checking and casting Larry DONE
 pass type data from simpleExp down to term tail Larry DONE
 use semantic data from simpleExp in term tail for type checking Larry DONE
 in Semantic Analyzer separate type-checking & casting from IR generation Larry DONE
