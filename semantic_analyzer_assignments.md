@@ -1,39 +1,39 @@
 ## C level
 
-* pass type data from term down to factor tail Larry DONE
-* use semantic data from term in factor tail to do type checking and casting Larry DONE
-* pass type data from simpleExp down to term tail Larry DONE
-* use semantic data from simpleExp in term tail for type checking Larry DONE
-* in Semantic Analyzer separate type-checking & casting from IR generation Larry DONE
-* write exhaustive routine for multiplication type-checking & casting Larry DONE
-* write exhaustive routine for addition type-checking & casting Mahesh DONE
-* need to write IR routines for generating float & int multiplication Larry DONE
-* write IR routines for generating int & float addition Mahesh DONE
-* write IR routines for OR & AND Mahesh DONE
-* write type check before NOT Mahesh DONE
-* write IR routine for NOT Mahesh DONE
-* write IR routine for level 1 int casting - return type to parser Luke DONE
-* write IR routine for level 1 float casting - return type to parser Luke DONE
-* write IR routine for level 2 int casting - return type to parser Luke DONE
-* write IR routine for level 2 float casting - return type to parser Luke DONE
-* write exhaustive routine for comparison type-checking & casting Luke DONE
-* write IR routines for integer comparison Luke DONE
-* write IR routines for float comparison Luke DONE
+* pass type data from term down to factor tail *Larry DONE*
+* use semantic data from term in factor tail to do type checking and casting *Larry DONE*
+* pass type data from simpleExp down to term tail *Larry DONE*
+* use semantic data from simpleExp in term tail for type checking *Larry DONE*
+* in Semantic Analyzer separate type-checking & casting from IR generation *Larry DONE*
+* write exhaustive routine for multiplication type-checking & casting *Larry DONE*
+* write exhaustive routine for addition type-checking & casting *Mahesh DONE*
+* need to write IR routines for generating float & int multiplication *Larry DONE*
+* write IR routines for generating int & float addition *Mahesh DONE*
+* write IR routines for OR & AND *Mahesh DONE*
+* write type check before NOT *Mahesh DONE*
+* write IR routine for NOT *Mahesh DONE*
+* write IR routine for level 1 int casting - return type to parser *Luke DONE*
+* write IR routine for level 1 float casting - return type to parser *Luke DONE*
+* write IR routine for level 2 int casting - return type to parser *Luke DONE*
+* write IR routine for level 2 float casting - return type to parser *Luke DONE*
+* write exhaustive routine for comparison type-checking & casting *Luke DONE*
+* write IR routines for integer comparison *Luke DONE*
+* write IR routines for float comparison *Luke DONE*
 
 ## B level
 
-* Create method to generate unique labels (semantic analyzer) Larry DONE
+* Create method to generate unique labels (semantic analyzer) *Larry DONE*
 * possibly necessary: update non-terminals to return a label, pass labels around tree
-* IR routines for IF - branch statements & drop label Mahesh DONE
-* write test for if with statement Larry DONE
-* write test for if with compound statement Luke DONE
-* write test for if/statement else/compound statement Mahesh DONE
-* write test for if compound statement else statement DONE
-* write test for if, then nested if, then else which matches the inner if DONE
-* IR routines for optional ELSE Mahesh DONE
-* IR routines for FOR Larry DONE
-* IR routines for WHILE Larry DONE
-* IR routines for REPEAT/UNITL Larry DONE
+* IR routines for IF - branch statements & drop label *Mahesh DONE*
+* write test for if with statement *Larry DONE*
+* write test for if with compound statement *Luke DONE*
+* write test for if/statement else/compound statement *Mahesh DONE*
+* write test for if compound statement else statement *DONE*
+* write test for if, then nested if, then else which matches the inner if *DONE*
+* IR routines for optional ELSE *Mahesh DONE*
+* IR routines for FOR *Larry DONE*
+* IR routines for WHILE *Larry DONE*
+* IR routines for REPEAT/UNITL *Larry DONE*
 * fix bug with backing up SP at BEGIN & not restoring it at END Misunderstanding - dont do this
 * add in type checking and casting for variable assignment
 * add in type checking for ordinal expressions on FOR loop
