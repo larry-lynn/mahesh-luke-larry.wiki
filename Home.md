@@ -6,7 +6,7 @@ Wiki page links
 * [[git_cheat_sheet|git_cheat_sheet]]
 * [[list_of_non_terminals|list_of_non_terminals]]
 * [[list_of_tokens|list_of_tokens]]
-* [[list_of_non_terminals|list_of_non_terminals]]
+* [[numbered_grammar_rules|numbered_grammar_rules]]
 * [[ebnf_definition|ebnf_definition]]
 * [[ebnf_definition|ebnf_definition]]
 * [[ebnf_definition|ebnf_definition]]
