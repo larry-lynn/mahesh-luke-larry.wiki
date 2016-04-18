@@ -4,7 +4,7 @@ Wiki page links
 
 * [[ebnf_definition|ebnf_definition]]
 * [[git_cheat_sheet|git_cheat_sheet]]
-* [[ebnf_definition|ebnf_definition]]
+* [[list_of_non_terminals|list_of_non_terminals]]
 * [[ebnf_definition|ebnf_definition]]
 * [[ebnf_definition|ebnf_definition]]
 * [[ebnf_definition|ebnf_definition]]
