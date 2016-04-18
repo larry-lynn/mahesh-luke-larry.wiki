@@ -24,7 +24,7 @@ Symbol4 MP_LPAREN "(" **--DONE**
 
 Symbol5 MP_RPAREN ")" **--DONE**
 
-Symbol11 MP_TIMES "*" **--DONE**
+Symbol11 MP_TIMES "\*" **--DONE**
 
 ## Larry
 
