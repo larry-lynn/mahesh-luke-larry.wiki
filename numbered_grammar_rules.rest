@@ -16,8 +16,10 @@
 15:ProcedureHeading ⟶ "procedure" procedureIdentifier OptionalFormalParameterList 
 16:FunctionHeading ⟶ "function" functionIdentifier OptionalFormalParameterList ":" Type 
 17:OptionalFormalParameterList ⟶ "(" FormalParameterSection FormalParameterSectionTail ")" 
-18: ⟶ ε 19:FormalParameterSectionTail ⟶ ";" FormalParameterSection FormalParameterSectionTail 
-20: ⟶ ε 21:FormalParameterSection ⟶ ValueParameterSection 
+18: ⟶ ε 
+19:FormalParameterSectionTail ⟶ ";" FormalParameterSection FormalParameterSectionTail 
+20: ⟶ ε 
+21:FormalParameterSection ⟶ ValueParameterSection 
 22: ⟶ VariableParameterSection 
 23:ValueParameterSection ⟶ IdentifierList ":" Type 
 24:VariableParameterSection ⟶ "var" IdentifierList ":" Type 
@@ -56,12 +58,14 @@
 57:ControlVariable ⟶ VariableIdentifier 
 58:InitialValue ⟶ OrdinalExpression 
 59:StepValue ⟶ "to" 
-60: ⟶ "downto" 61:FinalValue ⟶ OrdinalExpression 
+60: ⟶ "downto" 
+61:FinalValue ⟶ OrdinalExpression 
 62:ProcedureStatement ⟶ ProcedureIdentifier OptionalActualParameterList 
 63:OptionalActualParameterList ⟶ "(" ActualParameter ActualParameterTail ")" 
 64: ⟶ ε 
 65:ActualParameterTail ⟶ "," ActualParameter ActualParameterTail 
-66: ⟶ ε 67:ActualParameter ⟶ OrdinalExpression 
+66: ⟶ ε 
+67:ActualParameter ⟶ OrdinalExpression 
 68:Expression ⟶ SimpleExpression OptionalRelationalPart 
 69:OptionalRelationalPart ⟶ RelationalOperator SimpleExpression 
 70: ⟶ ε 
