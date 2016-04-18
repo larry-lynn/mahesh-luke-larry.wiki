@@ -32,7 +32,8 @@
 * update build file, run only symbol table tests by default Larry DONE 
 * upgrade symbol table dump format - extra info for func & proc params Larry DONE
 
-OUTSTANDING QUESTIONS 
+
+## OUTSTANDING QUESTIONS 
 * How do we further segment 'semantic records' & the construction of the symbol table from parser: analyzer? ANSWERED 
 * ask about data types again 
 * factor -> String? 
