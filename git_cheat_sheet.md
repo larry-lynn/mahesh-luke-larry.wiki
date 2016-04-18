@@ -56,7 +56,7 @@ you get those big long hashes from the git log git
 
 Go to your home directory (location changes from machine to machine) 
 
-```pwd /students/hilarion.lynn``
+```pwd /students/hilarion.lynn```
 
 Make a file with this special name. If it already exists, add an extra line to it 
 
