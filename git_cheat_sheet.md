@@ -70,8 +70,10 @@ Add information that looks like this to the file and save it
 
 and the error says something like 'this would overwrite local changes. stash your current work first' try 
 
-```mv file.java file.java.bak 
-git pull ```
+```
+mv file.java file.java.bak 
+git pull 
+```
 
 you can still get all of your existing work out of file.java.bak
 
