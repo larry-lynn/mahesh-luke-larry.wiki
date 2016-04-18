@@ -42,21 +42,38 @@ This commits all files that are staged, not just 1 git
 
 ```git push```
 
-Check the log to see who made changes to a file and when
+**Check the log to see who made changes to a file and when**
 
-git log myfile
+```git log myfile```
 
-See the differences between any 2 versions of a file in the repository for 2 commits at any point in time in the file's history
+**See the differences between any 2 versions of a file in the repository for 2 commits at any point in time in the file's history**
 
-you get those big long hashes from the git log git diff -r <big long hash 1> -r <big long hash 2> myfile
+you get those big long hashes from the git log git 
 
-Set it up so I don't have to authenticate every time I push with that weird password for Google code
+```diff -r <big long hash 1> -r <big long hash 2> myfile```
 
-Go to your home directory (location changes from machine to machine) pwd /students/hilarion.lynn Make a file with this special name. If it already exists, add an extra line to it .netrc Add information that looks like this to the file and save it machine code.google.com login <someuser>@gmail.com password <some-weird-password>
+***Set it up so I don't have to authenticate every time I push with that weird password for Google code**
 
-If you get an error on git pull
+Go to your home directory (location changes from machine to machine) 
 
-and the error says something like 'this would overwrite local changes. stash your current work first' try mv file.java file.java.bak git pull you can still get all of your existing work out of file.java.bak
+```pwd /students/hilarion.lynn``
+
+Make a file with this special name. If it already exists, add an extra line to it 
+
+```.netrc ```
+
+Add information that looks like this to the file and save it 
+
+```machine code.google.com login <someuser>@gmail.com password <some-weird-password>```
+
+**If you get an error on git pull**
+
+and the error says something like 'this would overwrite local changes. stash your current work first' try 
+
+```mv file.java file.java.bak 
+git pull ```
+
+you can still get all of your existing work out of file.java.bak
 
 What if I deleted a file and git pull says 'up to date'
 
