@@ -12,5 +12,5 @@ Wiki page links
 * [[scanner_assignments|scanner_assignments]]
 * [[semantic_analyzer_assignments|semantic_analyzer_assignments]]
 * [[symbol_table_assginments|symbol_table_assginments]]
-* [[ebnf_definition|ebnf_definition]]
+* [[testsuite_fixes_assignments|testsuite_fixes_assignments]]
 * [[ebnf_definition|ebnf_definition]]
