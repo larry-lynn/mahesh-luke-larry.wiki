@@ -32,13 +32,15 @@ Shows new files that have not yet been added to the repository, files that exist
 
 ```git status```
 
-Commit to your local repsitory
+**Commit to your local repsitory**
 
-This commits all files that are staged, not just 1 git commit -m 'my commit message here'
+This commits all files that are staged, not just 1 git 
 
-Publish the changes you have committed to your local repository back to the master repository
+```commit -m 'my commit message here'```
 
-git push
+**Publish the changes you have committed to your local repository back to the master repository**
+
+```git push```
 
 Check the log to see who made changes to a file and when
 
