@@ -10,7 +10,7 @@ Wiki page links
 * [[parse_symbol_errors|parse_symbol_errors]]
 * [[parser_assignments|parser_assignments]]
 * [[scanner_assignments|scanner_assignments]]
-* [[ebnf_definition|ebnf_definition]]
+* [[semantic_analyzer_assignments|semantic_analyzer_assignments]]
 * [[ebnf_definition|ebnf_definition]]
 * [[ebnf_definition|ebnf_definition]]
 * [[ebnf_definition|ebnf_definition]]
