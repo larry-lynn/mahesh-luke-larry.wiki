@@ -5,7 +5,9 @@ Program = ProgramHeading ";" Block "."
 ProgramHeading = "program" Identifier
 
 Block = VariableDeclarationPart ProcedureAndFunctionDeclarationPart StatementPart 
-VariableDeclarationPart = [ "var" VariableDeclaration ";" { VariableDeclaration ";" } ] ProcedureAndFunctionDeclarationPart = { ( ProcedureDeclaration | FunctionDeclaration ) ";" } 
+VariableDeclarationPart = [ "var" VariableDeclaration ";" { VariableDeclaration ";" } ]
+
+ProcedureAndFunctionDeclarationPart = { ( ProcedureDeclaration | FunctionDeclaration ) ";" } 
 StatementPart = CompoundStatement
 
 VariableDeclaration = Identifierlist ":" 
